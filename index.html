@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>포트폴리오</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Playfair Display', Georgia, serif;
+    background: #f5efe6;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+header span {
+    font-size: 18px;
+    color: #777;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+/* PROFILE */
+.profile {
+    display: flex;
+    align-items: center;
+    background: #fffaf3;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.profile-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.profile-info {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+/* SECTION */
+section {
+    margin-bottom: 50px;
+}
+
+section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* TIMELINE */
+.timeline {
+    border-left: 2px solid #ccc;
+    padding-left: 20px;
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -11px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background: #333;
+    border-radius: 50%;
+}
+
+.year {
+    width: 80px;
+    font-weight: bold;
+}
+
+.content {
+    flex: 1;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 5px 0;
+    }
+
+    .profile {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .profile-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .timeline-item {
+        flex-direction: column;
+    }
+
+    .year {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div>
+        <h1>ㅇㅇ</h1>
+        <span>ㅇ</span>
+    </div>
+    <nav>
+        <a href="#">ABOUT</a>
+        <a href="#">EXPERIENCE</a>
+        <a href="#">EDUCATION</a>
+        <a href="#">CONTACT</a>
+    </nav>
+</header>
+
+<div class="profile">
+    <img src="profile.jpg" alt="프로필 이미지" class="profile-img">
+    <div class="profile-info">
+        <div>이름: ㅇㅇ</div>
+        <div>연락처: ㅇ</div>
+        <div>거주지: ㅇ</div>
+        <div>이메일: ㅇ</div>
+    </div>
+</div>
+
+<section>
+    <h2>ABOUT</h2>
+    <p>간단한 자기소개를 입력하세요.</p>
+</section>
+
+<section>
+    <h2>WORK HISTORY</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="year">2024</div>
+            <div class="content">ㅇ</div>
+        </div>
+        <div class="timeline-item">
+            <div class="year">2023</div>
+            <div class="content"></div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>EDUCATION</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="year">ㅇ</div>
+            <div class="content">ㅇ</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>CONTACT</h2>
+    <p>전화: ㅇ</p>
+    <p>이메일: ㅇ</p>
+</section>
+
+<footer>
+    © 2026 ㅇㅇ. All Rights Reserved.
+</footer>
+
+</div>
+
+</body>
+</html>
